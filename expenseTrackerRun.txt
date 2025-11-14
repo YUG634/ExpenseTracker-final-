@@ -1,0 +1,26 @@
+Hey, to run the Expense Tracker:
+
+1. Open DatabaseConfig.java
+2. Replace ALL code with this:
+---------------------------------
+public class DatabaseConfig {
+    private static final String URL = "jdbc:mysql://localhost:3306/expense_trackerdb";
+    private static final String USERNAME = "root";
+    private static final String PASSWORD = ""; // Put your MySQL password here
+    
+    public static String getUrl() { return URL; }
+    public static String getUsername() { return USERNAME; }
+    public static String getPassword() { return PASSWORD; }
+}
+---------------------------------
+3. If you have no MySQL password, leave PASSWORD as ""
+4. If you have password, put it between the quotes
+5. Compile and run normally!
+
+to run code paste this: 
+# Navigate to the correct folder
+ cd JavaProject
+
+ # Now compile and run
+ javac -cp "mysql-connector-j-9.4.0.jar" *.java
+ java -cp ".;mysql-connector-j-9.4.0.jar" LoginPage

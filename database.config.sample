@@ -1,0 +1,6 @@
+#Database Configuration
+#Sat Nov 08 19:18:11 IST 2025
+\#\ Note=Change password to your MySQL password or leave empty if no password
+db.password=ADMIN12345
+db.url=jdbc\:mysql\://localhost\:3306/expense_trackerdb
+db.username=root
